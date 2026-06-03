@@ -1,0 +1,77 @@
+# Velocidad (4)
+rapido
+lento
+rapidamente
+lentamente
+# Emoción (6)
+feliz
+felizmente
+alegre
+alegremente
+triste
+valiente
+# Cualidad (16)
+brillante
+brillantemente
+ruidoso
+ruidosamente
+suave
+suavemente
+calmado
+tranquilo
+tranquilamente
+claro
+oscuro
+limpio
+fuerte
+debil
+sereno
+serenamente
+# Intensidad (9)
+intensamente
+profundamente
+libremente
+honestamente
+amablemente
+cautelosamente
+sutilmente
+gentilmente
+firmemente
+# Temperatura (6)
+fresco
+calido
+frio
+ardiente
+comodo
+incomodo
+# Tamaño (8)
+amplio
+estrecho
+corto
+largo
+ligero
+pesado
+alto
+bajo
+# Distancia (2)
+cerca
+lejos
+# Tiempo (4)
+temprano
+tarde
+siempre
+nunca
+# Precisión (4)
+exactamente
+claramente
+meticulosamente
+puntualmente
+# Refinamiento (8)
+tiernamente
+vagamente
+orgullosamente
+elegantemente
+delicadamente
+luminosamente
+vivo
+despacio

@@ -1,0 +1,44 @@
+# Complementos (42)
+# Alimentos (8)
+pescado
+manzana
+galleta
+cena
+postre
+fruta
+sopa
+leche
+# Obsequios (6)
+regalo
+abrazo
+mensaje
+carta
+juguete
+perfume
+# Abstractos narrativos (5)
+cuento
+historia
+nota
+poema
+pintura
+# Conceptos (10)
+tesoro
+viaje
+tarea
+idea
+plan
+verdad
+misterio
+destino
+recuerdo
+calma
+# Lugares (5)
+refugio
+paisaje
+jardin
+faro
+puerto
+# Objetos (3)
+semilla
+espejo
+bolsillo

@@ -1,0 +1,61 @@
+# Reglas Semánticas: Pares verbo:complemento INCOHERENTES (a rechazar)
+# Formato: verbo:complemento (todo normalizado)
+
+# MOVIMIENTO + OBJETOS ABSTRACTOS (incoherente)
+corre:poema
+corre:cuento
+corre:historia
+corre:nota
+corre:carta
+corre:idea
+corre:plan
+salta:verdad
+vuela:manzana
+vuela:sopa
+nada:tren
+nada:coche
+nada:fuego
+
+# LECTURA + OBJETOS NO TEXTUALES
+lee:manzana
+lee:pescado
+lee:sopa
+lee:regalo
+lee:abrazo
+lee:cena
+lee:postre
+
+# CONSUMICIÓN + OBJETOS NO COMESTIBLES
+come:poema
+come:cuento
+come:pintura
+come:carta
+come:nota
+come:viaje
+come:regalo
+come:mensaje
+bebe:pintura
+bebe:regalo
+bebe:carta
+
+# MÚSICA + OBJETOS CONTRADICTORES
+canta:fuego
+canta:agua
+canta:piedra
+canta:frio
+baila:lluvia
+baila:nieve
+
+# APRENDIZAJE + OBJETOS INCOHERENTES
+aprende:manzana
+aprende:pescado
+aprende:postre
+estudia:poema_comestible
+
+# OBJETOS ANIMADOS QUE NO PUEDEN HACER CIERTAS ACCIONES
+escribe:aire
+escribe:viento
+habla:piedra
+habla:fuego
+responde:mar
+mira:oscuridad
